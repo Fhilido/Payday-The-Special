@@ -1,4 +1,4 @@
-# Payday-The-Special
+# Payday The Special
 
 The game is inspired by Payday Series and my typical goofy ahhh parody games.
 
