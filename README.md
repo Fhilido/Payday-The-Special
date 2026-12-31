@@ -17,3 +17,6 @@ If you find secret (which you for sure will be able to find) you may say that yo
 - More Complicated Things in current Heist
 - Skins
 - GAMBLING!!!!!!
+
+Linux and Mac versions:
+Will be added as soon as I will have time.
